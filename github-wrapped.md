@@ -1,6 +1,6 @@
 # Oliver Morris — 2026 in code
 
-<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2026-01-01 to 2026-12-17</p>
+<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2026-01-01 to 2026-12-19</p>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="github-wrapped-card-dark.svg">
@@ -19,11 +19,11 @@
 
 | Metric | This period | Last year | Change |
 |:--|--:|--:|--:|
-| Contributions | 356 | 75 | ↑ 374.67% (+281) |
-| Commits | 277 | 65 | ↑ 326.15% (+212) |
-| Lines added | 255,747 | 491,859 | ↓ 48.00% (-236,112) |
-| Net lines | 158,579 | 15,279 | ↑ 937.89% (+143,300) |
-| Repositories created | 22 | 7 | ↑ 214.29% (+15) |
+| Contributions | 362 | 75 | ↑ 382.67% (+287) |
+| Commits | 282 | 65 | ↑ 333.85% (+217) |
+| Lines added | 257,607 | 491,859 | ↓ 47.63% (-234,252) |
+| Net lines | 160,337 | 15,279 | ↑ 949.39% (+145,058) |
+| Repositories created | 23 | 7 | ↑ 228.57% (+16) |
 
 </details>
 
@@ -33,14 +33,14 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="github-wrapped-calendar-dark.svg"><img alt="Daily commits calendar" src="github-wrapped-calendar-light.svg" width="100%"></picture>
 
 **Most active:** 2026-03-12 (20 contributions) · 2026-03 (69 contributions)
-**Repos:** 38 · **Created:** 22 · **Longest inactive:** 23 days
+**Repos:** 39 · **Created:** 23 · **Longest inactive:** 23 days
 
 - [elia2307/ECM2434CA](https://github.com/elia2307/ECM2434CA) — ⭐ 3
+- [oliver-morris/Github-Wrapped](https://github.com/oliver-morris/Github-Wrapped) — ⭐ 1
 - [oliver-morris/Earthquake-Early-Warning-System](https://github.com/oliver-morris/Earthquake-Early-Warning-System) — ⭐ 1
+- [oliver-morris/Trading-App](https://github.com/oliver-morris/Trading-App) — ⭐ 0
 - [oliver-morris/oliver-morris](https://github.com/oliver-morris/oliver-morris) — ⭐ 0
-- [oliver-morris/Github-Wrapped](https://github.com/oliver-morris/Github-Wrapped) — ⭐ 0
-- [oliver-morris/Crypto-Trading](https://github.com/oliver-morris/Crypto-Trading) — ⭐ 0
 
 </details>
 
-<sub>2026-01-01 – 2026-12-17 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
+<sub>2026-01-01 – 2026-12-19 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
