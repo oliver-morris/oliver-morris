@@ -49,7 +49,7 @@
 
 ## Oliver Morris — 2026 in code
 
-<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2026-01-01 to 2026-12-20</p>
+<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2026-01-01 to 2026-12-21</p>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="github-wrapped-card-dark.svg">
@@ -68,10 +68,10 @@
 
 | Metric | This period | Last year | Change |
 |:--|--:|--:|--:|
-| Contributions | 362 | 75 | ↑ 382.67% (+287) |
-| Commits | 282 | 65 | ↑ 333.85% (+217) |
-| Lines added | 257,607 | 491,859 | ↓ 47.63% (-234,252) |
-| Net lines | 160,337 | 15,279 | ↑ 949.39% (+145,058) |
+| Contributions | 363 | 75 | ↑ 384.00% (+288) |
+| Commits | 283 | 65 | ↑ 335.38% (+218) |
+| Lines added | 262,333 | 491,859 | ↓ 46.66% (-229,526) |
+| Net lines | 164,959 | 15,279 | ↑ 979.65% (+149,680) |
 | Repositories created | 23 | 7 | ↑ 228.57% (+16) |
 
 </details>
@@ -92,6 +92,6 @@
 
 </details>
 
-<sub>2026-01-01 – 2026-12-20 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
+<sub>2026-01-01 – 2026-12-21 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
 
 <!-- github-wrapped:end -->
