@@ -1,6 +1,6 @@
 # Oliver Morris — 2026 in code
 
-<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2026-01-01 to 2026-12-21</p>
+<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2026-01-01 to 2026-12-22</p>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="github-wrapped-card-dark.svg">
@@ -43,4 +43,4 @@
 
 </details>
 
-<sub>2026-01-01 – 2026-12-21 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
+<sub>2026-01-01 – 2026-12-22 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
