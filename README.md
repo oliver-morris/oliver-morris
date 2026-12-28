@@ -49,7 +49,7 @@
 
 ## Oliver Morris — 2026 in code
 
-<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2026-01-01 to 2026-12-27</p>
+<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2026-01-01 to 2026-12-28</p>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="github-wrapped-card-dark.svg">
@@ -68,11 +68,11 @@
 
 | Metric | This period | Last year | Change |
 |:--|--:|--:|--:|
-| Contributions | 364 | 77 | ↑ 372.73% (+287) |
-| Commits | 284 | 67 | ↑ 323.88% (+217) |
-| Lines added | 262,333 | 508,162 | ↓ 48.38% (-245,829) |
-| Net lines | 164,910 | 30,504 | ↑ 440.62% (+134,406) |
-| Repositories created | 23 | 7 | ↑ 228.57% (+16) |
+| Contributions | 371 | 77 | ↑ 381.82% (+294) |
+| Commits | 290 | 67 | ↑ 332.84% (+223) |
+| Lines added | 263,805 | 508,162 | ↓ 48.09% (-244,357) |
+| Net lines | 166,272 | 30,504 | ↑ 445.08% (+135,768) |
+| Repositories created | 24 | 7 | ↑ 242.86% (+17) |
 
 </details>
 
@@ -82,16 +82,16 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="github-wrapped-calendar-dark.svg"><img alt="Daily commits calendar" src="github-wrapped-calendar-light.svg" width="100%"></picture>
 
 **Most active:** 2026-03-12 (20 contributions) · 2026-03 (69 contributions)
-**Repos:** 39 · **Created:** 23 · **Longest inactive:** 23 days
+**Repos:** 40 · **Created:** 24 · **Longest inactive:** 23 days
 
 - [elia2307/ECM2434CA](https://github.com/elia2307/ECM2434CA) — ⭐ 3
 - [oliver-morris/Github-Wrapped](https://github.com/oliver-morris/Github-Wrapped) — ⭐ 1
 - [oliver-morris/Earthquake-Early-Warning-System](https://github.com/oliver-morris/Earthquake-Early-Warning-System) — ⭐ 1
+- [oliver-morris/WhereWatch](https://github.com/oliver-morris/WhereWatch) — ⭐ 0
 - [oliver-morris/Trading-App](https://github.com/oliver-morris/Trading-App) — ⭐ 0
-- [oliver-morris/oliver-morris](https://github.com/oliver-morris/oliver-morris) — ⭐ 0
 
 </details>
 
-<sub>2026-01-01 – 2026-12-27 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
+<sub>2026-01-01 – 2026-12-28 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
 
 <!-- github-wrapped:end -->
