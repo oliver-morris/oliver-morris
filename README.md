@@ -47,13 +47,13 @@
 
 <!-- github-wrapped:start -->
 
-## Oliver Morris — 2026 in code
+## Oliver Morris — 2027 in code
 
-<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2026-01-01 to 2026-12-31</p>
+<p><a href="https://github.com/oliver-morris">@oliver-morris</a> · 2027-01-01 to 2027-01-01</p>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="github-wrapped-card-dark.svg">
-<img alt="Oliver Morris’s GitHub activity for 2026" src="github-wrapped-card-light.svg" width="100%">
+<img alt="Oliver Morris’s GitHub activity for 2027" src="github-wrapped-card-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -62,17 +62,17 @@
 </picture>
 
 <details>
-<summary>Year-over-year · 2025</summary>
+<summary>Year-over-year · 2026</summary>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="github-wrapped-comparison-dark.svg"><img alt="Year-over-year comparison of contributions, commits, added lines and net lines" src="github-wrapped-comparison-light.svg" width="100%"></picture>
 
 | Metric | This period | Last year | Change |
 |:--|--:|--:|--:|
-| Contributions | 373 | 82 | ↑ 354.88% (+291) |
-| Commits | 291 | 70 | ↑ 315.71% (+221) |
-| Lines added | 264,231 | 508,377 | ↓ 48.02% (-244,146) |
-| Net lines | 166,698 | 30,719 | ↑ 442.65% (+135,979) |
-| Repositories created | 25 | 8 | ↑ 212.50% (+17) |
+| Contributions | 0 | 0 | → 0.00% (0) |
+| Commits | 0 | 0 | → 0.00% (0) |
+| Lines added | 0 | 0 | → 0.00% (0) |
+| Net lines | 0 | 0 | → 0.00% (0) |
+| Repositories created | 0 | 0 | → 0.00% (0) |
 
 </details>
 
@@ -81,8 +81,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="github-wrapped-calendar-dark.svg"><img alt="Daily commits calendar" src="github-wrapped-calendar-light.svg" width="100%"></picture>
 
-**Most active:** 2026-03-12 (20 contributions) · 2026-03 (69 contributions)
-**Repos:** 41 · **Created:** 25 · **Longest inactive:** 23 days
+**Most active:** 2027-01-01 (0 contributions) · 2027-01 (0 contributions)
+**Repos:** 41 · **Created:** 0 · **Longest inactive:** 1 days
 
 - [elia2307/ECM2434CA](https://github.com/elia2307/ECM2434CA) — ⭐ 3
 - [oliver-morris/Github-Wrapped](https://github.com/oliver-morris/Github-Wrapped) — ⭐ 1
@@ -92,6 +92,6 @@
 
 </details>
 
-<sub>2026-01-01 – 2026-12-31 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
+<sub>2027-01-01 – 2027-01-01 · Net lines = lines added − lines removed. Commit calendar covers accessible repositories; hover for daily counts.</sub>
 
 <!-- github-wrapped:end -->
